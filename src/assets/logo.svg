@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <style>
+    .logo-path { fill: none; stroke: #0A3847; stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; }
+    .text { fill: #0A3847; font-family: Arial, sans-serif; font-weight: bold; }
+  </style>
+  <path class="logo-path" d="M250 100 A150 150 0 0 1 400 250 A150 150 0 0 1 250 400 A150 150 0 0 1 100 250 A150 150 0 0 1 250 100 Z"/>
+  <path class="logo-path" d="M250 150 L250 350 M175 200 L325 200 M175 300 L325 300"/>
+  <path class="logo-path" d="M200 175 L300 175 L250 225 Z"/>
+  <path class="logo-path" d="M200 325 L300 325 L250 275 Z"/>
+</svg>
